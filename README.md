@@ -11,7 +11,13 @@ We submitted our work **"Multi-Modal Audio Anomaly Detection with Enhanced DeSpa
 You can download the full paper here: [KCC 2025 Audio Anomaly Detection Paper (PDF)](pdf/self_supervised_wavelet_transformer_fusion_industrial_audio_anomaly_detection.pdf)
 
 ---
-
+## 📝 Authors & My Role
+- **Authors**: 김석현(제1저자), 정호성(제2저자)
+- **My Contribution (제2저자 역할)**:
+  - **데이터 파이프라인 구축**: 모델 학습용 음향 데이터 전처리 및 배치 파이프라인 설계
+  - **데이터 증강(Augmentation)**: 옥타브 단위 음향 증강 기법 구현을 통해 노이즈 환경 데이터 강건성(Robustness) 향상
+  - **실험 및 평가**: 실상황 소음 데이터셋 기반 성능 평가 및 결과 분석 참여
+    
 ## 🔍 Features
 
 * **Modular Architecture**: Clean separation into utilities, model definitions, training loops, and entry points.
